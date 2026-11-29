@@ -266,5 +266,6 @@ domain_suffix_set:
   - ccemby.eu.org
   - play.ccisp.eu.org
   - mygo3.agagag.eu.org
+  - emby.guanlan.org
 ip_cidr_set:
   - 89.58.30.135
