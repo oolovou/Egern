@@ -8,6 +8,7 @@ domain_set:
   - direct.embycc.wybcs.work
   - tv.micu.hk
   - gz.kingmedia.cc.cd
+  - movie.kingemby.com
   - svip.yuntv.de
   - vip.yuntv.de
   - speed.yuntv.de
@@ -38,7 +39,6 @@ domain_set:
   - 5165163.xyz
   - onatoshi.114514.quest
   - online-distribute.bgp.yt
-  - movie.kingemby.com
 domain_suffix_set:
   - cmecloud.cn
   - guangyacdn.com
