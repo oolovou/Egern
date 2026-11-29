@@ -15,8 +15,6 @@ domain_set:
   - emos.777666888.xyz
   - cx.dylan.xin
   - v6.dylan.xin
-  - mygo.agagag.eu.org
-  - mygo2.agagag.eu.org
   - emby101.origamiart.uk
   - emby.9ll.kdns.fr
   - cmwhite.embymv.cc
@@ -51,3 +49,4 @@ domain_suffix_set:
   - oss.thxnk.cc
   - mwyy.de
   - cdn.aetrix.love
+  - agagag.eu.org
