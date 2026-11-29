@@ -12,7 +12,6 @@ domain_set:
   - vip.yuntv.de
   - speed.yuntv.de
   - emos.777666888.xyz
-  - awsjp.panelio.org
   - cx.dylan.xin
   - v6.dylan.xin
   - mygo.agagag.eu.org
@@ -29,8 +28,10 @@ domain_set:
   - media.emby.pro
   - gcf.betop.uk
   - gy.meowfly.de
+  - lyslite.panelio.org
 domain_suffix_set:
   - cmecloud.cn
   - guangyacdn.com
   - gxwplay.top
   - okemby.org
+  - panelio.org
