@@ -34,6 +34,8 @@ domain_set:
   - ca.montahd.com
   - emoss.eeew.eu.org
   - xn--inrt1kowsjwjkrdbt8b.ibukifuko.tech
+  - em.4348663.xyz
+  - 5165163.xyz
 domain_suffix_set:
   - cmecloud.cn
   - guangyacdn.com
@@ -42,6 +44,5 @@ domain_suffix_set:
   - panelio.org
   - emby.bangumi.ca
   - saodu6.top
-  - 5165163.xyz
   - cdn.feimu.tv
   - oss.thxnk.cc
