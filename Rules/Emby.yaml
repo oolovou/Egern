@@ -212,7 +212,7 @@ domain_suffix_set:
   - echos.cc.cd
   - inemby.us.ci
   - ofo.033388.xyz
-  - lyj.ysz.dpdns.org
+  - dpdns.org
   - 605305.xyz
   - luxrealm.liminalnet.us
   - stream.yue.to
@@ -233,7 +233,6 @@ domain_suffix_set:
   - yuntv.de
   - wybcs.work
   - gy.meowfly.de
-  - tbag.dpdns.org
   - tbagemby.tbag.qzz.io
   - emby.my
   - 876645.xyz
@@ -268,5 +267,6 @@ domain_suffix_set:
   - play.ccisp.eu.org
   - mygo3.agagag.eu.org
   - emby.guanlan.org
+  - guanlanio.xyz
 ip_cidr_set:
   - 89.58.30.135
