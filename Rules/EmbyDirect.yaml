@@ -5,7 +5,6 @@ no_resolve: true
 domain_set:
   - huangmin.cc.cd
   - 2l.585820.xyz
-  - direct.embycc.wybcs.work
   - tv.micu.hk
   - gz.kingmedia.cc.cd
   - movie.kingemby.com
@@ -23,7 +22,6 @@ domain_set:
   - emby.chapanda.site
   - white.chapanda.sbs
   - test.inemby.us.ci
-  - embycc.wybcs.work
   - media.emby.pro
   - gcf.betop.uk
   - gy.meowfly.de
@@ -59,3 +57,4 @@ domain_suffix_set:
   - ftp2.eu.org
   - covh.eu.org
   - mobaiemby.site
+  - wybcs.work
