@@ -36,6 +36,8 @@ domain_set:
   - onatoshi.114514.quest
   - online-distribute.bgp.yt
   - og.998899.dpdns.org
+domain_keyword_set:
+  - proxyz
 domain_suffix_set:
   - cmecloud.cn
   - guangyacdn.com
@@ -63,4 +65,3 @@ domain_suffix_set:
   - play.ccisp.eu.org
   - emby.my
   - speedtest-babybus.apple-cdn.net
-  - proxyz-c12d559e06d0bf7f.louyumingdeshizhu.com
