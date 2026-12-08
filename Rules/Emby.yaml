@@ -270,5 +270,7 @@ domain_suffix_set:
   - chapanda.site
   - chapandao.top
   - jingcai.dijia.baby
+  - wedg.top
+  - wemby.top
 ip_cidr_set:
   - 89.58.30.135
