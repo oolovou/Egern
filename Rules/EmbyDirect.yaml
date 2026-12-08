@@ -19,8 +19,6 @@ domain_set:
   - cmwhite.embymv.cc
   - cdn.zhezhi.art
   - stream-1.sadchicktv.com
-  - emby.chapanda.site
-  - white.chapanda.sbs
   - test.inemby.us.ci
   - media.emby.pro
   - gcf.betop.uk
@@ -66,3 +64,7 @@ domain_suffix_set:
   - emby.my
   - speedtest-babybus.apple-cdn.net
   - emby.guabitv.online
+  - chapanda.sbs
+  - chapanda.site
+  - chapandao.top
+  - jingcai.dijia.baby
