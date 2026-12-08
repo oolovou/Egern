@@ -192,10 +192,6 @@ domain_suffix_set:
   - airplane.nubebelle.com
   - us.aemby.de
   - emby.snowstorm.cc.cd
-  - teawaya.com
-  - emby.7s.l.cd
-  - emby.chapanda.site
-  - white.chapanda.sbs
   - eemby.cc.cd
   - sbz.mac89.com
   - od.emby.fan
@@ -270,5 +266,9 @@ domain_suffix_set:
   - emby.guanlan.org
   - guanlanio.xyz
   - emby.guabitv.online
+  - chapanda.sbs
+  - chapanda.site
+  - chapandao.top
+  - jingcai.dijia.baby
 ip_cidr_set:
   - 89.58.30.135
