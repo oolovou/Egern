@@ -33,7 +33,6 @@ domain_set:
   - 5165163.xyz
   - onatoshi.114514.quest
   - online-distribute.bgp.yt
-  - og.998899.dpdns.org
 domain_keyword_set:
   - proxyz
 domain_suffix_set:
@@ -52,6 +51,7 @@ domain_suffix_set:
   - ciallo.party
   - emby.guanlan.org
   - guanlanio.xyz
+  - 998899.dpdns.org
   - fmao.eu.org
   - zzm.li
   - ftp2.eu.org
