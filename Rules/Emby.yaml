@@ -269,5 +269,6 @@ domain_suffix_set:
   - mygo3.agagag.eu.org
   - emby.guanlan.org
   - guanlanio.xyz
+  - emby.guabitv.online
 ip_cidr_set:
   - 89.58.30.135
