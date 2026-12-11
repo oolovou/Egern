@@ -272,5 +272,11 @@ domain_suffix_set:
   - wedg.top
   - wemby.top
   - niubi.us.kg
+  - zdz.plus
+  - 2026234.xyz
+  - 2026345.xyz
+  - 2026456.xyz
+  - 2026567.xyz
+  - 2026678.xyz
 ip_cidr_set:
   - 89.58.30.135
