@@ -279,5 +279,6 @@ domain_suffix_set:
   - 2026567.xyz
   - 2026678.xyz
   - vody.trevely.de5.net
+  - maoy.de
 ip_cidr_set:
   - 89.58.30.135
