@@ -278,5 +278,6 @@ domain_suffix_set:
   - 2026456.xyz
   - 2026567.xyz
   - 2026678.xyz
+  - vody.trevely.de5.net
 ip_cidr_set:
   - 89.58.30.135
