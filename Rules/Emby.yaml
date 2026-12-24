@@ -175,7 +175,6 @@ domain_suffix_set:
   - zox.show
   - shsiis.cloudfisher.cc
   - link00.yyssr.org
-  - xueshan.liminalnet.com
   - okemby.org
   - emby.hutaoindex.com
   - origamiart.fun
@@ -281,5 +280,6 @@ domain_suffix_set:
   - nonx.eu.cc
   - fych.feiyue.lol
   - site.younoair.de
+  - liminalnet.com
 ip_cidr_set:
   - 89.58.30.135
